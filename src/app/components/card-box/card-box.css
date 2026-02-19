@@ -1,0 +1,34 @@
+.card-container{
+    color:white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    border-radius: 12px;
+    background-color: #ED0000;
+    height: fill;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px 30px;
+}
+
+.card-middle{
+    height: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.card-footer{
+    font-size: 22px;
+    display: flex;
+    justify-content: space-around;
+    height: 30%;
+}
+
+.card-limit{
+    display:flex;
+    justify-content: flex-end;
+    font-size: medium;
+}

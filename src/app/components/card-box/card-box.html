@@ -1,0 +1,21 @@
+<div class ="card-container shadow-box">
+<div class = "card-logo">
+    <app-logo-white logoWidth="120"/>
+</div>
+
+<div class = "card-middle">
+<div>
+<img src="/assets/chip.png" style="width:45px">
+    <div>
+        <p>XXXX-XXX-XXX-1111</p>
+    </div>
+</div>
+</div>
+<div class="card-footer">
+<p>Olá, {{accountData.name}}!</p>
+<p>Ag {{accountData.account.agency}}</p>
+<p>CC {{accountData.account.number}}</p>
+</div>
+<div class = "card-limit">
+    <p>Limite: R${{accountData.card.limit}}</p>
+</div>
